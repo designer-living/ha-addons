@@ -1,6 +1,6 @@
 name: "HEOS Link Bridge"
 description: "HEOS Link Bridge allowing you to control a non Denon/Marantz amp volume from the HEOS app"
-version: "0.1.0"
+version: "0.1.1"
 slug: "heos_link_bridge"
 url: "https://github.com/designer-living/ha-addons/tree/main/heos_link_bridge"
 init: false
