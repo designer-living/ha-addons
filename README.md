@@ -9,8 +9,12 @@ pretty easy. Follow [the official instructions][third-party-addons] on the
 website of Home Assistant, and use the following URL:
 
 ```txt
-https://github.com/foxy82/ha-addons
+https://github.com/designer-living/ha-addons
 ```
+
+Or add it in one click:
+
+[![Open your Home Assistant instance and show the add repository dialog with this repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fdesigner-living%2Fha-addons)
 
 
 ## Add-ons provided by this repository
@@ -23,4 +27,8 @@ https://github.com/foxy82/ha-addons
 
     Set up a Generic RTSP Camera and a binary sensor to get video notifications to Amazon devices that support live view. Eg. Echo Show.
 
+- **[HEOS Link Bridge](/heos_link_bridge/README.md)**
 
+    Control a non Denon/Marantz amplifier from the HEOS app: a HEOS Link's power, source and volume commands are passed to a Home Assistant media player.
+
+[third-party-addons]: https://www.home-assistant.io/common-tasks/os#installing-a-third-party-add-on-repository

@@ -1,0 +1,1 @@
+heos-link-control-proxy==0.5

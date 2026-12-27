@@ -1,0 +1,29 @@
+name: "HEOS Link Bridge"
+description: "HEOS Link Bridge allowing you to control a non Denon/Marantz amp volume from the HEOS app"
+version: "0.1.0"
+slug: "heos_link_bridge"
+url: "https://github.com/designer-living/ha-addons/tree/main/heos_link_bridge"
+init: false
+homeassistant_api: true
+arch:
+  - aarch64
+  - amd64
+  - armv7
+startup: services
+ports:
+  23/tcp: 23
+
+options:
+  heos_links:
+    - heos_link_ip: 127.0.0.1
+      ha_media_player_entity_id: "media_player.amp"
+      ha_media_player_heos_source: "HEOS"
+schema:
+  heos_links:
+    - heos_link_ip: match(^((25[0-5]|(2[0-4]|1\d|[1-9]|)\d)\.?\b){4}$)
+      ha_media_player_entity_id: match(media_player\..*)
+      ha_media_player_heos_source: str
+      ha_media_player_non_heos_source: str?
+      heos_source: str?
+      non_heos_source: str?
+  log_level: list(trace|debug|info|notice|warning|error|fatal)?

@@ -1,0 +1,25 @@
+configuration:
+  heos_links:
+    name: A list of HEOS links
+    description: A list of HEOS links you want this add on to bridge
+
+  heos_link_ip:
+    name: HEOS Links IP address
+    description: The IP address of the HEOS link that will connect to this addon
+  ha_media_player_entity_id:
+    name: Home Assistant Media Player Entity ID
+    description: The Home assistant entity ID (e.g. media_player.amp) that this HEOS link will control
+  ha_media_player_heos_source:
+    name: media_player HEOS source
+    description: The source on your media_player that the HEOS link is connected to
+  ha_media_player_non_heos_source:
+    name: media_player non HEOS source
+    description: A source on your media_player that isn't connected to the HEOS (defaults to "TV" you should only need to change if this is the source you connected your HEOS Device to)
+  heos_source:
+    name: HEOS Source
+    description: The source you select in the HEOS app - (defaults to "CD")
+  non_heos_source:
+    name: non HEOS source
+    description: This is the source that is reported to HEOS when your media player isn't on the HEOS source - defaults to "TV" and you should only need to change this if you want to select TV in the HEOS app
+network:
+  23/tcp: The port the add on will listen on - this is the port that the Denon HEOS app expects to connect to. Defaults of 23 should be correct.
