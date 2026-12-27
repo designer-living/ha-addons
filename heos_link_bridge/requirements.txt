@@ -1,1 +1,1 @@
-py-ha-ws-client==0.3
+heos-link-control-proxy==0.5

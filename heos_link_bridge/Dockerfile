@@ -1,7 +1,6 @@
 ARG BUILD_FROM
 FROM $BUILD_FROM
 
-ENV PYTHONPATH "${PYTHONPATH}:/app/heos_link_control_proxy"
 ENV PYTHONUNBUFFERED 1
 
 WORKDIR /app
@@ -10,7 +9,6 @@ WORKDIR /app
 COPY run.sh /
 COPY requirements.txt requirements.txt
 COPY heos_bridge.py heos_bridge.py
-COPY heos_link_control_proxy /app/heos_link_control_proxy/
 
 RUN pip install -r requirements.txt
 

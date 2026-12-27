@@ -3,7 +3,6 @@ import json
 import logging
 from py_ha_ws_client.client import HomeAssistantWsClient
 
-from heos_link_control_proxy.bridge import HeosBridgeProxy
 from heos_link_control_proxy.heos_protocol import HeosProtocol
 from heos_link_control_proxy.home_assistant_handler import HomeAssistantHandler
 
@@ -40,6 +39,30 @@ def convert_config(config = {}):
         converted_config[ip] = converted_heos
 
     return converted_config
+
+class HeosBridgeProxy():
+
+    def __init__(self, config, bridge_host='0.0.0.0', bridge_port=23):
+        self.bridge_host = bridge_host
+        self.bridge_port = bridge_port
+        logging.debug(f"Config: {config}")
+        self.config = config
+        self.client = HomeAssistantHandler(HomeAssistantWsClient.in_ha_addon())
+
+    async def main(self):
+        logging.info("Connecting to Home Assistant")
+        await self.client.connect()
+        logging.info("Connected to Home Assistant")
+
+        loop = asyncio.get_running_loop()
+        server = await loop.create_server(
+            lambda: HeosProtocol(self.client, self.config),
+            self.bridge_host, self.bridge_port)
+
+        async with server:
+            logging.info(f"Server Started on {self.bridge_host}:{self.bridge_port}")
+            await server.serve_forever()
+
 
 if __name__ == '__main__':
 
