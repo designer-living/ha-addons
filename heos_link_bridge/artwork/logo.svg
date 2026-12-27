@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200">
+<rect x="1" y="1" width="498" height="198" rx="28" fill="#ffffff"/>
+<g transform="translate(16 36) scale(1)"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#e8202a"/></linearGradient></defs><rect x="4" y="4" width="120" height="120" rx="28" fill="#ffffff"/>
+<path d="M16 72 Q64 20 112 72" fill="none" stroke="url(#hg)" stroke-width="7" stroke-linecap="round"/>
+<rect x="20.5" y="72.2" width="7" height="20.8" rx="3.5" fill="url(#hg)"/><rect x="30.5" y="64.2" width="7" height="28.8" rx="3.5" fill="url(#hg)"/><rect x="40.5" y="58.5" width="7" height="34.5" rx="3.5" fill="url(#hg)"/><rect x="50.5" y="55.1" width="7" height="37.9" rx="3.5" fill="url(#hg)"/><rect x="60.5" y="54.0" width="7" height="39.0" rx="3.5" fill="url(#hg)"/><rect x="70.5" y="55.1" width="7" height="37.9" rx="3.5" fill="url(#hg)"/><rect x="80.5" y="58.5" width="7" height="34.5" rx="3.5" fill="url(#hg)"/><rect x="90.5" y="64.2" width="7" height="28.8" rx="3.5" fill="url(#hg)"/><rect x="100.5" y="72.2" width="7" height="20.8" rx="3.5" fill="url(#hg)"/>
+<path d="M14 96 H114" stroke="#1f1f1f" stroke-width="6" stroke-linecap="round"/></g>
+<text x="164" y="92" font-family="Liberation Sans" font-weight="700" font-size="50" fill="#1f1f1f">HEOS Link</text>
+<text x="164" y="148" font-family="Liberation Sans" font-weight="400" font-size="50" fill="#1f1f1f">Bridge</text>
+</svg>
